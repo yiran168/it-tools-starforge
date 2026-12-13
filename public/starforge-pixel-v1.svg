@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>Starforge observatory mascot</title>
+  <rect width="32" height="32" rx="6" fill="#5e507e"/>
+  <g shape-rendering="crispEdges">
+    <!-- Pixel portrait: the observatory operator drawn in three-quarter profile. -->
+    <path fill="#312842" d="M9 5h4V3h8v2h4v3h3v6h1v7h-3v3h-1v2h3v4H5v-3h3v-2h4v-2h-2v-2H8v-2H7v-3h1v-4h1Z"/>
+    <path fill="#494064" d="M10 7h4V5h7v2h4v3h2v10h-3v3h-4v-3h-5v-8h-5Z"/>
+    <path fill="#605680" d="M12 7h4V6h5v2h-5v1h-4Zm9 2h3v2h-3Z"/>
+    <path fill="#c37f76" d="M10 14h3v-2h4v1h3v3h2v3h-2v4h-3v2h-4v-3h-2v-2H10v-2H8v-1h2Z"/>
+    <path fill="#f6c9ab" d="M10 14h3v-2h4v1h3v3h1v3h-3v3h-5v-2h-2v-2H9v-1h1Z"/>
+    <path fill="#494064" d="M9 9h5V8h6v2h3v3h-3v2h-2v-2h-2v1h-2v1h-3v-3H9Z"/>
+    <path fill="#312842" d="M11 16h4v1h-1v2h-2v-2h-1Zm1 4h2v1h-2Z"/>
+    <path fill="#fff0cc" d="M12 17h1v1h-1Z"/>
+    <path fill="#da9384" d="M15 19h2v1h-2Z"/>
+    <path fill="#78bcb0" d="M16 3h6v2h3v3h2v5h-2V9h-2V7h-2V5h-5Z"/>
+    <path fill="#312842" d="M23 11h4v2h2v6h-2v2h-4v-2h-2v-6h2Z"/>
+    <path fill="#78bcb0" d="M23 13h4v6h-4Z"/>
+    <path fill="#b9e1c8" d="M24 14h2v3h-2Z"/>
+    <path fill="#ead29a" d="M19 8h1v2h2v1h-2v2h-1v-2h-2v-1h2Z"/>
+    <path fill="#464069" d="M9 27h4v-2h2v1h4v-3h3v3h3v2h2v2H7v-2h2Z"/>
+    <path fill="#91c5b0" d="M14 26h3v1h4v-2h1v3h-5v-1h-3Z"/>
+  </g>
+</svg>

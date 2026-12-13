@@ -1,0 +1,11 @@
+# SPA fallbacks can also match /assets/*; use Workers' ETag revalidation
+# rather than marking potential HTML responses immutable.
+/sw.js
+  Cache-Control: no-cache
+
+/manifest.webmanifest
+  Cache-Control: no-cache
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin

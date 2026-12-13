@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <title>Starforge conductor's cap</title>
+  <g stroke-linejoin="round" stroke="#192c4b" stroke-width="2">
+    <path fill="#2397a6" d="M4 20L2 15Q-1 9 8 6L14 4Q16 3 19 4L25 6Q33 9 30 15L28 20Z"/>
+    <path fill="#fff2d3" d="M4 16Q16 13 28 16V22H4Z"/>
+    <path fill="#192c4b" d="M4 21Q16 19 28 21Q26 28 16 28Q6 28 4 21Z"/>
+    <path d="M9 23Q16 26 23 23" stroke="#ffcb55" stroke-linecap="round" stroke-width="1.5"/>
+    <path fill="#ffd158" d="M16 6L18.5 11L24 12L20 16L21 21L16 18L11 21L12 16L8 12L13.5 11Z" stroke-width="1.7"/>
+  </g>
+</svg>

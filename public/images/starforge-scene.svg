@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 64" shape-rendering="crispEdges">
+  <title>Starforge, Observatory District at night</title>
+  <rect width="192" height="64" fill="#11152b"/>
+  <path d="M75 0h117v64H38v-5h10v-5h12v-7h13v-9h10v-8h12v-8h12v-9h10V5H75Z" fill="#181b34"/>
+  <path d="M132 0h60v42h-14v-4h-11v-6h-12v-6h-13v-8h-10Z" fill="#242642"/>
+  <path d="M0 58h54v-2h28v-3h9v-3h10v-5h6v-3h8v-4h12v8h9v5h11v13H0Z" fill="#222541"/>
+  <path d="M0 61h66v-2h21v-2h15v-2h19v-2h25v11H0Z" fill="#2f2c4c"/>
+  <path d="M91 44h9v-3h6v-4h5v-3h8v-5h13v-3h14v-3h20v2h13v4h13v4h-21v-2h-16v2h-14v3h-12v5h-12v5h-10v4H91Z" fill="#382f54"/>
+  <path d="M161 16h5v-3h8v3h4v4h2v7h-3v4h-5v2h-7v-3h-5v-5h-2v-5h3Z" fill="#dfba9c"/>
+  <path d="M159 20h3v5h4v4h5v2h5v1h-4v2h-7v-3h-5v-5h-2v-6Z" fill="#b98287"/>
+  <path d="M173 17h3v1h-3zm-6 8h2v1h-2zm8 0h3v1h-3z" fill="#bc9386"/>
+  <g fill="#77768f">
+    <path d="M104 12h1v1h-1zm15-6h1v1h-1zm7 14h1v1h-1zm-14 9h1v1h-1zm43-21h1v1h-1zm-11 7h1v1h-1zm39-8h1v1h-1zm6 16h1v1h-1zm-84 12h1v1h-1zm-22-20h1v1h-1z"/>
+  </g>
+  <g fill="#e0caa7">
+    <path d="M135 7h1v2h2v1h-2v2h-1v-2h-2V9h2zm52 28h1v1h1v1h-1v1h-1v-1h-1v-1h1zm-67-12h1v1h-1z"/>
+  </g>
+  <!-- A small observatory on the left side of the terrace. -->
+  <path d="M89 58v-6h3v-4h4v-3h11v3h4v3h3v7Z" fill="#18192f"/>
+  <path d="M92 52h3v-3h4v-2h6v2h4v3Z" fill="#4a3b61"/>
+  <path d="M105 45h1v2h-1zm-4-3h1v4h-1zm-2 0h4v1h-4Z" fill="#8b7890"/>
+  <path d="M95 55h4v2h-4Zm8 0h3v2h-3Z" fill="#c99d7c"/>
+  <!-- Foreground terrace, character and a powered-off field terminal. -->
+  <path d="M0 63h110v-3h8v-2h40v-4h15v-3h19v13H0Z" fill="#181a30"/>
+  <path d="M100 62h19v-3h10v-3h14v2h18v-2h9v-2h22v2h-22v2h-9v2h-29v2h-12v2h-20Z" fill="#554563"/>
+  <path d="M111 55h4v-6h18v6h5v3h-27Z" fill="#191b30"/>
+  <path d="M116 50h15v6h-15Z" fill="#52666e"/>
+  <path d="M118 51h9v1h-9zm0 2h3v1h-3zm5 0h2v1h-2Z" fill="#91b6a5"/>
+  <path d="M128 55h2v1h-2Z" fill="#e3b681"/>
+  <g transform="translate(130 13) scale(1.65)">
+    <!-- Pixel portrait: the observatory operator drawn in three-quarter profile. -->
+        <path fill="#312842" d="M9 5h4V3h8v2h4v3h3v6h1v7h-3v3h-1v2h3v4H5v-3h3v-2h4v-2h-2v-2H8v-2H7v-3h1v-4h1Z"/>
+        <path fill="#494064" d="M10 7h4V5h7v2h4v3h2v10h-3v3h-4v-3h-5v-8h-5Z"/>
+        <path fill="#605680" d="M12 7h4V6h5v2h-5v1h-4Zm9 2h3v2h-3Z"/>
+        <path fill="#c37f76" d="M10 14h3v-2h4v1h3v3h2v3h-2v4h-3v2h-4v-3h-2v-2H10v-2H8v-1h2Z"/>
+        <path fill="#f6c9ab" d="M10 14h3v-2h4v1h3v3h1v3h-3v3h-5v-2h-2v-2H9v-1h1Z"/>
+        <path fill="#494064" d="M9 9h5V8h6v2h3v3h-3v2h-2v-2h-2v1h-2v1h-3v-3H9Z"/>
+        <path fill="#312842" d="M11 16h4v1h-1v2h-2v-2h-1Zm1 4h2v1h-2Z"/>
+        <path fill="#fff0cc" d="M12 17h1v1h-1Z"/>
+        <path fill="#da9384" d="M15 19h2v1h-2Z"/>
+        <path fill="#78bcb0" d="M16 3h6v2h3v3h2v5h-2V9h-2V7h-2V5h-5Z"/>
+        <path fill="#312842" d="M23 11h4v2h2v6h-2v2h-4v-2h-2v-6h2Z"/>
+        <path fill="#78bcb0" d="M23 13h4v6h-4Z"/>
+        <path fill="#b9e1c8" d="M24 14h2v3h-2Z"/>
+        <path fill="#ead29a" d="M19 8h1v2h2v1h-2v2h-1v-2h-2v-1h2Z"/>
+        <path fill="#464069" d="M9 27h4v-2h2v1h4v-3h3v3h3v2h2v2H7v-2h2Z"/>
+        <path fill="#91c5b0" d="M14 26h3v1h4v-2h1v3h-5v-1h-3Z"/>
+  </g>
+  <path d="M177 51h3v-2h12v15h-18v-6h3Z" fill="#27243b"/>
+  <path d="M179 52h5v-2h8v2h-8v2h-5Z" fill="#51405d"/>
+  <path d="M182 55h3v1h-3zm5-2h2v1h-2z" fill="#9b747e"/>
+</svg>

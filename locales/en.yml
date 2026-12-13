@@ -1,0 +1,611 @@
+home:
+  categories:
+    newestTools: 'New'
+    favoriteTools: 'Favorites'
+    allTools: 'All tools'
+    favoritesDndToolTip: 'Drag to reorder favorites'
+  subtitle: 'Handy tools for developers'
+  toggleMenu: 'Toggle menu'
+  home: Home
+  uiLib: 'UI library'
+  support: 'Support IT Tools development'
+  buyMeACoffee: 'Buy me a coffee'
+  follow:
+    title: 'Enjoying IT Tools?'
+    p1: 'Star IT Tools on'
+    githubRepository: 'IT Tools on GitHub'
+    p2: 'or follow us on'
+    twitterXAccount: 'IT Tools on X'
+    thankYou: 'Thank you!'
+  nav:
+    github: 'GitHub repository'
+    githubRepository: 'IT Tools on GitHub'
+    twitterX: 'X account'
+    twitterXAccount: 'IT Tools on X'
+    about: 'About IT Tools'
+    aboutLabel: 'About'
+    darkMode: 'Dark mode'
+    lightMode: 'Light mode'
+    mode: 'Switch between dark and light modes'
+about:
+  content: |
+    # About IT Tools
+
+    [Corentin Thomasset](https://corentin.tech?utm_source=it-tools&utm_medium=about) created IT Tools, a collection of free tools for developers and IT professionals. Starforge is an independent edition with a redesigned interface and additional tools.
+
+    IT Tools is open source under the GPL-3.0 license. You can [support the original creator](https://www.buymeacoffee.com/cthmsst).
+
+    ## Technology and deployment
+
+    This edition uses Vue 3 and Naive UI. For a list of dependencies, see package.json in your copy of the project. To deploy it, connect your GitHub repository to Cloudflare Workers Builds and follow DEPLOY-WORKERS.md.
+
+    ## Feedback
+
+    For issues with this edition, contact the maintainer of your deployment. For bugs or feature requests related to the original project, visit [IT Tools on GitHub](https://github.com/CorentinTh/it-tools/issues/new/choose).
+
+404:
+  notFound: '404 · Page not found'
+  sorry: 'The page may have moved or the link may be out of date.'
+  maybe: 'Check the address or return home to search for a tool.'
+  backHome: 'Return home'
+favoriteButton:
+  remove: 'Remove from favorites'
+  add: 'Add to favorites'
+toolCard:
+  new: New
+search:
+  label: Search
+commandPalette:
+  bannerSearch: Search tools
+  label: 'Commands'
+  placeholder: 'Search tools and commands…'
+  noResults: 'No matching tools or commands'
+  close: 'Close'
+clipboard:
+  writeFailed: 'Could not copy to the clipboard.'
+toolInterface:
+  editor:
+    output: 'Output format'
+    source: 'Formatted HTML source'
+    text: 'Plain text'
+    download: 'Download text file'
+    failed: 'The text file could not be downloaded.'
+  passwordHints:
+    length: '{count} Unicode characters, {bytes} UTF-8 bytes'
+    repeated: 'Repeating the same pattern does not make a password unpredictable.'
+    ordered: 'A simple ordered sequence is easy to predict.'
+    advice: 'Use a different, randomly generated password for each account. This estimate cannot tell whether a password was exposed.'
+  byteMode:
+    input: 'Input format'
+    output: 'Output format'
+    hex: 'Hexadecimal bytes'
+    invalid: 'Enter complete hexadecimal bytes.'
+  authCipher:
+    title: 'AES-GCM authenticated encryption'
+    hint: 'This option runs locally and detects tampering. Use it for new text; the original controls below still accept legacy formats.'
+    mode: 'Operation'
+    encrypt: 'Encrypt with AES-GCM'
+    decrypt: 'Decrypt with AES-GCM'
+    input: 'Text or Starforge encrypted envelope'
+    passphrase: 'Passphrase'
+    working: 'Working locally…'
+    copy: 'Copy result'
+    failed: 'Could not complete the operation. Check the passphrase, envelope and message size.'
+    output: 'Result'
+  bcrypt:
+    hashTitle: 'Create a bcrypt hash'
+    input: 'Password or text'
+    bytes: '{count} UTF-8 bytes'
+    tooLong: 'bcrypt cannot safely accept more than 72 UTF-8 bytes.'
+    cost: 'Cost factor'
+    wait: 'Working locally…'
+    generate: 'Generate hash'
+    copy: 'Copy hash'
+    failed: 'The bcrypt operation could not finish.'
+    hashResult: 'Resulting hash'
+    verifyTitle: 'Verify against a bcrypt hash'
+    hashInput: 'Expected bcrypt hash'
+    badHash: 'Enter a valid 60-character bcrypt hash.'
+    expensive: 'This interactive tool limits hashing to cost {cost}.'
+    verify: 'Verify match'
+    match: 'The password matches.'
+    noMatch: 'The password does not match.'
+  token:
+    avoidAmbiguous: 'Exclude easily confused characters such as 0 and O'
+    noAlphabet: 'Choose at least one character group.'
+    noRandom: 'Secure randomness is unavailable in this browser.'
+    alphabetSize: 'Characters available: {count}'
+  digests:
+    expected: 'Compare an expected hex digest'
+    hexExample: 'Hexadecimal'
+    matches: 'Matches: {names}'
+    noMatch: 'No algorithm matches that hexadecimal digest.'
+    keyFormat: 'Key encoding'
+    invalidHexKey: 'Use complete hexadecimal bytes for the key.'
+    invalidUsername: 'The username cannot contain a colon, and neither field may contain control characters.'
+    copyToken: 'Copy Base64 token'
+    basicWarning: 'Base64 is not encryption. Use this header only over HTTPS.'
+  ula:
+    method: 'Generation method'
+    fromMac: 'MAC address and time (RFC 4193)'
+    random: 'Random, no MAC address'
+    localOnly: 'These prefixes are for private IPv6 networks, not public routing.'
+    mac: 'MAC address'
+    invalid: 'Enter a complete MAC address.'
+    randomFailed: 'Secure randomness is unavailable in this browser.'
+    generate: 'Generate another prefix'
+    prefix: 'ULA prefix'
+    first: 'First /64 subnet'
+    last: 'Last /64 subnet'
+  macLookup:
+    address: 'MAC address or vendor prefix'
+    invalid: 'Enter a complete MAC address or a six-digit prefix.'
+    multicast: 'Multicast / group'
+    unicast: 'Unicast'
+    vendor: 'Vendor info'
+    enter: 'Enter an address to look up a vendor.'
+    local: 'Locally administered address: its prefix does not identify a vendor.'
+    group: 'Group address: not a device vendor identifier.'
+    unknown: 'No vendor found in the bundled registry.'
+    copy: 'Copy vendor info'
+    generateLocal: 'Generate a locally administered unicast address'
+  subnet:
+    usable: Usable addresses
+    pointToPoint: A /31 has two endpoint addresses for a point-to-point link.
+  identifiers:
+    format: Output format
+    text: One per line
+    uuidv7Hint: UUIDv7 includes the creation time in milliseconds. It is an identifier, not a secret.
+    ulidRead: Read a ULID timestamp
+    utc: UTC time
+    unixMilliseconds: Unix milliseconds
+    invalidUlid: Enter a 26-character ULID.
+  chmod:
+    importMode: Paste octal or symbolic permissions
+    applyMode: Apply mode
+    invalidMode: Use three or four octal digits, or an ls-style symbolic mode.
+    specialMode: Special permission bits
+  bip39:
+    notice: For testing only. Do not enter a real wallet recovery phrase.
+    language: Word list
+    entropy: Entropy (hex)
+    generate: Generate new entropy
+    copyEntropy: Copy entropy
+    mnemonic: Mnemonic words
+    copyMnemonic: Copy mnemonic words
+    invalidEntropy: Enter 32, 40, 48, 56, or 64 hexadecimal characters.
+    invalidMnemonic: Invalid BIP-39 mnemonic or word list.
+    generationFailed: Could not generate random entropy in this browser.
+    copiedEntropy: Entropy copied.
+    copiedMnemonic: Mnemonic words copied.
+  binary:
+    mode: Encoding for both directions
+    legacy: Legacy ASCII / byte mode
+    encode: Text to binary
+    decode: Binary to text
+    invalidUtf8: Enter valid UTF-8 bytes. Use only 0 and 1 in groups of eight; spaces are allowed.
+    invalidLegacy: Enter binary digits in complete groups of eight.
+  qrCodePreview: QR code for the entered text
+  wifiQrCodePreview: QR code for the Wi-Fi network
+  codeOutput: Code output
+  base64:
+    downloadFailed: Could not start the file download.
+    autoExtension: 'Auto: .{extension}'
+    imagePreview: Preview of the decoded image
+    encodeUrlSafe: Encode as URL-safe Base64
+    decodeUrlSafe: Decode URL-safe Base64
+  jsonFormatter:
+    sort: 'Sort keys'
+    indent: 'Indent size'
+    copy: 'Copy JSON'
+    input: 'Input JSON'
+    placeholder: 'Paste JSON or JSON5'
+    output: 'Formatted JSON'
+    invalid: 'Enter valid JSON or JSON5.'
+  stopwatch:
+    start: 'Start'
+    pause: 'Pause'
+    resume: 'Resume'
+    reset: 'Reset'
+    elapsed: 'Elapsed time'
+  totp:
+    secret: 'Secret'
+    placeholder: 'Paste your TOTP secret...'
+    generate: 'Generate a new random secret'
+    invalid: 'Use Base32 characters (A–Z and 2–7).'
+    required: 'Enter a secret.'
+    countdown: 'Next code in {seconds}s'
+    open: 'Open in an authenticator app'
+    qr: 'Authenticator setup QR code'
+    hex: 'Secret in hexadecimal'
+    hexPlaceholder: 'Secret in hex will be displayed here'
+    epoch: 'Unix time (seconds)'
+    epochPlaceholder: 'Unix timestamp in seconds'
+    counter: 'Time-step counter'
+    decimal: 'Decimal:'
+    decimalPlaceholder: 'Counter in decimal'
+    paddedHex: 'Padded hex:'
+    paddedHexPlaceholder: 'Counter in hexadecimal'
+    previous: 'Previous'
+    current: 'Current OTP'
+    next: 'Next'
+    copyPrevious: 'Copy previous OTP'
+    copyCurrent: 'Copy current OTP'
+    copyNext: 'Copy next OTP'
+    copied: 'Copied!'
+tools:
+  csv-to-json:
+    title: 'CSV to JSON'
+    description: 'Convert delimited data to JSON while preserving leading zeros and quoted fields.'
+  contrast-checker:
+    title: 'Contrast checker'
+    description: 'Check text and background colors against WCAG AA and AAA contrast thresholds.'
+  json-to-typescript:
+    title: 'JSON to TypeScript'
+    description: 'Infer TypeScript types from JSON, including nested objects, arrays and optional fields.'
+  categories:
+    favorite-tools: 'Favorites'
+    crypto: Crypto
+    converter: Converter
+    web: Web
+    images and videos: 'Images and videos'
+    development: Development
+    network: Network
+    math: Math
+    measurement: Measurement
+    text: Text
+    data: Data
+
+  safelink-decoder:
+    title: 'Outlook Safe Links decoder'
+    description: 'Extract the original URL from an Outlook Safe Links address.'
+
+  ascii-text-drawer:
+    title: 'ASCII art text generator'
+    description: 'Turn plain text into ASCII art with a choice of fonts and layouts.'
+
+  json-to-xml:
+    title: 'JSON to XML'
+    description: 'Convert JSON data into an XML document.'
+
+  xml-to-json:
+    title: 'XML to JSON'
+    description: 'Convert an XML document into JSON data.'
+
+  regex-tester:
+    title: 'Regex tester'
+    description: 'Run a regular expression against sample text and inspect the matches.'
+
+  regex-memo:
+    title: 'Regex cheat sheet'
+    description: 'Look up JavaScript regular expression syntax and examples.'
+
+  email-normalizer:
+    title: 'Email normalizer'
+    description: 'Normalize email addresses for easier comparison and deduplication.'
+
+  markdown-to-html:
+    title: 'Markdown to HTML'
+    description: 'Convert Markdown into HTML, with a print option for PDF export.'
+
+  password-strength-analyser:
+    title: Password strength analyser
+    description: 'Estimate password strength and how long a password might take to crack.'
+
+  chronometer:
+    title: 'Stopwatch'
+    description: 'Measure elapsed time with start, pause and reset controls.'
+
+  token-generator:
+    title: Token generator
+    description: 'Generate a random string with your choice of letters, digits and symbols.'
+
+    uppercase: 'Uppercase (ABC…)'
+    lowercase: 'Lowercase (abc…)'
+    numbers: 'Numbers (123…)'
+    symbols: 'Symbols (!-;…)'
+    length: Length
+    tokenPlaceholder: 'The token...'
+    copied: 'Token copied to the clipboard'
+    button:
+      copy: Copy
+      refresh: Refresh
+  percentage-calculator:
+    title: Percentage calculator
+    description: 'Calculate percentages, proportions and percentage changes.'
+
+  svg-placeholder-generator:
+    title: SVG placeholder generator
+    description: 'Create SVG placeholder images for layouts and prototypes.'
+
+  json-to-csv:
+    title: JSON to CSV
+    description: 'Convert JSON to CSV and detect column headers automatically.'
+
+  camera-recorder:
+    title: Camera recorder
+    description: 'Take photos or record video with your camera.'
+
+  keycode-info:
+    title: 'Keyboard event viewer'
+    description: 'Press a key to inspect its JavaScript key code, location and modifier keys.'
+
+  emoji-picker:
+    title: Emoji picker
+    description: 'Find and copy emoji and inspect their Unicode code points.'
+
+  color-converter:
+    title: Color converter
+    description: 'Convert colors between HEX, RGB, HSL and CSS color names.'
+
+  bcrypt:
+    title: 'bcrypt'
+    description: 'Hash a string with bcrypt or check it against an existing hash.'
+
+  crontab-generator:
+    title: 'Cron expression generator'
+    description: 'Build and validate cron expressions and read the resulting schedule.'
+
+  http-status-codes:
+    title: HTTP status codes
+    description: 'Look up HTTP status codes and what they mean.'
+
+  sql-prettify:
+    title: 'SQL formatter'
+    description: 'Format SQL queries in a range of SQL dialects.'
+
+  benchmark-builder:
+    title: Benchmark builder
+    description: 'Compare how long different tasks take to run.'
+
+  git-memo:
+    title: 'Git cheat sheet'
+    description: 'Find common Git commands and examples.'
+
+  slugify-string:
+    title: 'Slug generator'
+    description: 'Turn text into a slug for a URL, filename or ID.'
+
+  encryption:
+    title: 'Text encryption and decryption'
+    description: 'Encrypt or decrypt text with a selected algorithm and key.'
+
+  random-port-generator:
+    title: Random port generator
+    description: 'Generate random port numbers outside the well-known range of 0–1023.'
+
+  yaml-prettify:
+    title: 'YAML formatter'
+    description: 'Format YAML with consistent indentation.'
+
+  eta-calculator:
+    title: ETA calculator
+    description: 'Estimate when a task will finish based on its current progress.'
+
+  roman-numeral-converter:
+    title: Roman numeral converter
+    description: 'Convert between Roman numerals and decimal numbers.'
+
+  hmac-generator:
+    title: 'HMAC generator'
+    description: 'Calculate a message authentication code with a secret key and a hash function.'
+
+  bip39-generator:
+    title: 'BIP39 mnemonic generator'
+    description: 'Convert entropy to a BIP39 mnemonic phrase or recover the entropy from a phrase.'
+
+  base64-file-converter:
+    title: Base64 file converter
+    description: 'Convert files and images to Base64 or decode Base64 into a file.'
+
+  list-converter:
+    title: List converter
+    description: 'Sort, reverse or transform lists, and add prefixes or suffixes.'
+
+  base64-string-converter:
+    title: 'Base64 text encoder and decoder'
+    description: 'Encode text as Base64 or decode Base64 back into text.'
+
+  toml-to-yaml:
+    title: TOML to YAML
+    description: 'Convert a TOML document to YAML.'
+
+  math-evaluator:
+    title: 'Math expression evaluator'
+    description: 'Evaluate expressions with functions such as sqrt, cos, sin and abs.'
+
+  json-to-yaml-converter:
+    title: JSON to YAML converter
+    description: 'Convert JSON data to YAML.'
+
+  url-parser:
+    title: URL parser
+    description: 'Inspect a URL’s protocol, host, port, path and query parameters.'
+
+  iban-validator-and-parser:
+    title: IBAN validator and parser
+    description: 'Validate an IBAN and inspect its country code, BBAN and formatting.'
+
+  user-agent-parser:
+    title: 'User-Agent parser'
+    description: 'Identify browser, operating system and device details from a User-Agent string.'
+
+  numeronym-generator:
+    title: Numeronym generator
+    description: 'Shorten words by counting the letters between the first and last, as in i18n.'
+
+  case-converter:
+    title: Case converter
+    description: 'Change the capitalization and naming style of text.'
+
+  html-entities:
+    title: 'HTML entity encoder and decoder'
+    description: 'Convert special characters to HTML entities or decode them back into text.'
+
+  json-prettify:
+    title: 'JSON formatter'
+    description: 'Format JSON with adjustable indentation and optional key sorting.'
+
+  docker-run-to-docker-compose-converter:
+    title: 'Docker Run to Compose'
+    description: 'Convert a docker run command to a Docker Compose file.'
+
+  mac-address-lookup:
+    title: MAC address lookup
+    description: 'Look up a device vendor by MAC address.'
+
+  mime-types:
+    title: MIME types
+    description: 'Look up MIME types by file extension or find extensions for a MIME type.'
+
+  toml-to-json:
+    title: TOML to JSON
+    description: 'Convert a TOML document to JSON.'
+
+  lorem-ipsum-generator:
+    title: Lorem ipsum generator
+    description: 'Generate Lorem ipsum text for design mockups and layouts.'
+
+  qrcode-generator:
+    title: 'QR code generator'
+    description: 'Create and download a QR code for text or a URL with custom colors.'
+
+  wifi-qrcode-generator:
+    title: 'Wi-Fi QR code generator'
+    description: 'Create a QR code that lets people join a Wi-Fi network.'
+
+  xml-formatter:
+    title: XML formatter
+    description: 'Format XML with consistent indentation.'
+
+  temperature-converter:
+    title: Temperature converter
+    description: 'Convert temperatures between Celsius, Fahrenheit, Kelvin and other scales.'
+
+  chmod-calculator:
+    title: 'chmod calculator'
+    description: 'Calculate file permissions and the corresponding chmod command.'
+
+  rsa-key-pair-generator:
+    title: RSA key pair generator
+    description: 'Generate an RSA public and private key pair in PEM format.'
+
+  html-wysiwyg-editor:
+    title: 'Visual HTML editor'
+    description: 'Edit formatted text visually and inspect the resulting HTML source.'
+
+  yaml-to-toml:
+    title: YAML to TOML
+    description: 'Convert a YAML document to TOML.'
+
+  mac-address-generator:
+    title: MAC address generator
+    description: 'Generate MAC addresses with a chosen prefix, quantity and letter case.'
+
+  json-diff:
+    title: JSON diff
+    description: 'Compare two JSON objects and highlight their differences.'
+
+  jwt-parser:
+    title: JWT parser
+    description: 'Decode a JSON Web Token and inspect its contents.'
+
+  date-converter:
+    title: Date-time converter
+    description: 'Convert dates and times between common formats.'
+
+  phone-parser-and-formatter:
+    title: Phone parser and formatter
+    description: 'Validate phone numbers and inspect their format, country code and type.'
+
+  ipv4-subnet-calculator:
+    title: IPv4 subnet calculator
+    description: 'Calculate network and subnet details from an IPv4 CIDR block.'
+
+  og-meta-generator:
+    title: 'Open Graph meta tag generator'
+    description: 'Generate HTML metadata for link previews on social platforms.'
+
+  ipv6-ula-generator:
+    title: IPv6 ULA generator
+    description: 'Generate an IPv6 unique local address prefix and inspect its subnet range.'
+
+  hash-text:
+    title: 'Text hashing'
+    description: 'Calculate text hashes using MD5, SHA-256 and other algorithms.'
+
+  json-to-toml:
+    title: JSON to TOML
+    description: 'Convert JSON data to TOML.'
+
+  device-information:
+    title: Device information
+    description: 'Inspect screen size, pixel ratio, browser information and other device details.'
+
+  pdf-signature-checker:
+    title: PDF signature checker
+    description: 'Inspect digital signatures in a PDF and check for changes since signing.'
+
+  json-minify:
+    title: 'JSON minifier'
+    description: 'Remove unnecessary whitespace from JSON.'
+
+  ulid-generator:
+    title: ULID generator
+    description: 'Generate lexicographically sortable unique identifiers (ULIDs).'
+
+  string-obfuscator:
+    title: 'String masking'
+    description: 'Mask part of a string while keeping selected characters visible.'
+
+  base-converter:
+    title: Integer base converter
+    description: 'Convert integers between decimal, hexadecimal, binary and other bases.'
+
+  yaml-to-json-converter:
+    title: YAML to JSON converter
+    description: 'Convert a YAML document to JSON.'
+
+  uuid-generator:
+    title: 'UUID generator'
+    description: 'Generate universally unique identifiers (UUIDs).'
+
+  ipv4-address-converter:
+    title: IPv4 address converter
+    description: 'Convert IPv4 addresses to decimal, binary, hexadecimal or IPv6 notation.'
+
+  text-statistics:
+    title: Text statistics
+    description: 'Count characters and words and measure text size in bytes.'
+
+  text-to-nato-alphabet:
+    title: 'NATO phonetic alphabet'
+    description: 'Convert text to NATO spelling words for clear spoken communication.'
+
+  basic-auth-generator:
+    title: 'Basic Auth header generator'
+    description: 'Build a Basic Authorization header from a username and password.'
+
+  text-to-unicode:
+    title: Text to Unicode
+    description: 'Convert between text and its Unicode representation.'
+
+  ipv4-range-expander:
+    title: IPv4 range expander
+    description: 'Find the subnet and CIDR notation that cover a range of IPv4 addresses.'
+
+  text-diff:
+    title: Text diff
+    description: 'Compare two texts side by side and highlight the differences.'
+
+  otp-generator:
+    title: OTP code generator
+    description: 'Generate time-based one-time passwords (TOTP) for multifactor authentication.'
+
+  url-encoder:
+    title: 'URL encoder and decoder'
+    description: 'Apply or remove URL percent encoding.'
+
+  text-to-binary:
+    title: Text to ASCII binary
+    description: 'Convert between text and its binary ASCII representation.'
